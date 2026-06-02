@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marvel love ❤️</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial;
+  background: linear-gradient(135deg,#ff9acb,#ffb6d5,#ffcfe6);
+  overflow-x:hidden;
+}
+
+/* 🎬 INTRO */
+#intro{
+  position:fixed;
+  inset:0;
+  background: linear-gradient(135deg,#ff9acb,#ffb6d5,#ffcfe6);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  z-index:999;
+}
+
+#intro h1{
+  color:white;
+  font-size:24px;
+  text-shadow:0 0 25px #ff4d6d;
+  animation: heroText 2s ease-in-out infinite alternate;
+}
+
+@keyframes heroText{
+  from{transform:scale(0.95); opacity:0.7;}
+  to{transform:scale(1.05); opacity:1;}
+}
+
+#intro button{
+  margin-top:20px;
+  padding:14px 24px;
+  border:none;
+  border-radius:14px;
+  background:#ff4d6d;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.08);}
+  100%{transform:scale(1);}
+}
+
+/* 💖 hearts */
+.heart{
+  position:fixed;
+  bottom:-10px;
+  color:#ff4d6d;
+  font-size:18px;
+  animation: floatUp 6s linear infinite;
+  pointer-events:none;
+  z-index:998;
+}
+
+@keyframes floatUp{
+  0%{transform:translateY(0); opacity:0;}
+  10%{opacity:1;}
+  100%{transform:translateY(-110vh); opacity:0;}
+}
+
+/* login */
+#loginPage{
+  display:none;
+  text-align:center;
+  margin-top:120px;
+}
+
+input, button{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border-radius:12px;
+  border:none;
+  font-size:16px;
+}
+
+button{
+  background:#ff4d6d;
+  color:white;
+}
+
+/* app */
+#app{
+  display:none;
+  max-width:500px;
+  margin:auto;
+  padding:20px;
+}
+
+/* 💥 IMPROVED CARDS */
+.card{
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(10px);
+  margin-top:18px;
+  padding:12px;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+  animation: fadeIn 0.8s ease;
+  transition:0.3s ease;
+  overflow:hidden;
+}
+
+.card:hover{
+  transform:scale(1.03);
+  box-shadow:0 15px 35px rgba(255,77,109,0.25);
+}
+
+.card img{
+  width:100%;
+  border-radius:14px;
+  transition:0.4s ease;
+}
+
+.card img:hover{
+  transform:scale(1.05);
+}
+
+.card p{
+  text-align:center;
+  margin-top:10px;
+  color:#c2185b;
+  font-weight:bold;
+}
+
+/* music */
+audio{
+  width:100%;
+  margin-top:15px;
+}
+
+/* ➕ PAGE 2 */
+#page2{
+  display:none;
+  max-width:500px;
+  margin:auto;
+  padding:20px;
+}
+
+#page2 textarea{
+  width:100%;
+  height:220px;
+  border:none;
+  border-radius:15px;
+  padding:12px;
+  font-size:16px;
+  outline:none;
+  resize:none;
+  background:rgba(255,255,255,0.85);
+  backdrop-filter:blur(10px);
+}
+
+.navBtn{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  border:none;
+  background:#ff4d6d;
+  color:white;
+  font-size:22px;
+  cursor:pointer;
+  margin-top:20px;
+  transition:0.3s;
+}
+
+.navBtn:hover{
+  transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎬 INTRO -->
+<div id="intro">
+  <h1>❤️ عشان بس تعرفي بحبك قد اي ❤️</h1>
+  <button onclick="startFilm()">يلا بينا ❤</button>
+</div>
+
+<!-- LOGIN -->
+<div id="loginPage">
+  <h2 style="text-align:center;">هنا الباسورد يقلبي ❤️</h2> 
+  <input type="password" id="pass">
+  <button onclick="login()">دخول ❤️</button>
+</div>
+
+<!-- APP -->
+<div id="app">
+
+  <h2 style="text-align:center;color:#c2185b;">❤ أحلى بنوته حبتها من قلبي ❤</h2>
+
+  <audio id="music" controls loop>
+    <source src="love.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- 8 صور -->
+  <div class="card">
+    <img src="1.jpg">
+    <p>أأول صوره شفتها ليكي ولازم تكون اول حاجه احطها💖😁💖</p>
+  </div>
+
+  <div class="card"><img src="2.jpg"><p>😘❤️ أول بجامه عيد يا بطتيد</p></div>
+  <div class="card"><img src="3.jpg"><p>🫡❤️ الأوتفيت اللي خطف قلبي قلبي</p></div>
+  <div class="card"><img src="4.jpg"><p>😂❤️ ومين ينسى اول اكله من ايديكي</p></div>
+  <div class="card"><img src="5.jpg"><p>❤ يخلاثوووو ع العسل🫠</p></div>
+  <div class="card"><img src="6.jpg"><p>🥹❤️ من احلا الحاجات اللي بفتكرها بينا </p></div>
+  <div class="card"><img src="7.jpg"><p>❤️ فرحتني قوي دي خدي بالك 💖</p></div>
+  <div class="card"><img src="8.jpg"><p>🥰❤️ وطبعا لازم نختمها باول مره نمتي فيها وانتي بتكلميني وقتها كنت بدعي انك تفضلي معايا دايما وتفضلي حاسه بالامان دايما نحيتي وبحاول ع قد مقدر افرحك وابقا قد ثقتك حسيتك بنتي واختي واغلى حاجه ليا فعلا</p></div>
+
+  <!-- زر السهم -->
+  <div style="text-align:center;margin-top:30px;">
+    <button class="navBtn" onclick="goPage2()">↓</button>
+  </div>
+
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2">
+
+  <h2 style="text-align:center;color:#c2185b;">نتكلم بجد بقا🙂</h2>
+
+  <textarea placeholder="وطبعا مهما اعمل برضوا مش هعرف اوصف خمسه ف الميه من اللي جوايا ليكي 
+  بس اللي اقدر اقولهولك اني بموت فيكي يدودس ودائما هحبك كل يوم اكتر
+  طبعا انتي متضايقه مني عشان مش بكلمك زي الاول مش بدور عليكي زي الاول بقيت بسكت
+  صدقيني والله غصب عني
+  امي كانت زعلانه مني عشان كنت بلعب كتير وبزاكر قليل وكمان امتحاني كمان شهر ف بقت مش بتكلمني 
+  كمان وصلت لدرجه انها مش بتاكل معايا
+  ولما لقيتني بقيت بزاكر اكتر من ساعت العيد بقيت يشوفها مبسوطه
+  ف مش عايز اضايقها بقيت بسيب ليها التليفون عشان مقعدش اشتت نفسي بيه
+  فده اللي مخلياني مش بكلمك زي الاول
+  بس ده معناه اني مش بحبك لا والله
+  يداليا هو مع اني مينفعش اقولك كد
+  بس يدودو انا يوم عرفات قعدت ادعيلك كتير معايا وكل صلاه ليكي نصيب معايا بس انا لا زهقت منك ولا هزهق يروحي والله❤️"></textarea>
+
+  <div style="text-align:center;">
+    <button class="navBtn" onclick="backPage()">↑</button>
+  </div>
+
+</div>
+
+<script>
+
+const PASSWORD = "myprincess";
+
+function startFilm(){
+  document.getElementById("intro").style.display="none";
+  document.getElementById("loginPage").style.display="block";
+}
+
+function login(){
+  let p = document.getElementById("pass").value;
+
+  if(p === PASSWORD){
+    document.getElementById("loginPage").style.display="none";
+    document.getElementById("app").style.display="block";
+
+    let music = document.getElementById("music");
+    music.play().catch(()=>{});
+  }else{
+    alert(`هاتي بوسه الاول كده
+عشان حسستيني اني ضايقتك
+وتعويض عن انك مبتحبنيش 😔`);
+  }
+}
+
+function heart(){
+  const h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="❤️";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=(3+Math.random()*3)+"s";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),6000);
+}
+setInterval(heart,300);
+
+function goPage2(){
+  document.getElementById("app").style.display="none";
+  document.getElementById("page2").style.display="block";
+}
+
+function backPage(){
+  document.getElementById("page2").style.display="none";
+  document.getElementById("app").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
